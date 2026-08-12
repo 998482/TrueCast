@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1051949346378",
+    "project_id": "soundapplication",
+    "storage_bucket": "soundapplication.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1051949346378:android:00783e29886b76d13d80b3",
+        "android_client_info": {
+          "package_name": "com.example.soundapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1051949346378-81sjue32oai5bccgu05cifruisgftkj4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFnBOh_NxjrWQFFZUMFcMsf5CITY1jGSs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1051949346378-81sjue32oai5bccgu05cifruisgftkj4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1051949346378-v32c3fs4plio9cd0bjt2896487imtf0d.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.soundapplication"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
